@@ -4,7 +4,7 @@
 
 Структура проекта
 
- src/university/Main.java — исходный код на Java
+ src/university/Main.java — исходный код на Java\n
  model/university.vpp — проект Visual Paradigm со всеми UML-диаграммами
  docs/diagrams/ — экспортированные изображения UML-диаграмм
  docs/run_screenshot.png — скриншот выполнения программы
