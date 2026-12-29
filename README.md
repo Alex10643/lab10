@@ -43,3 +43,7 @@ UML-диаграммы
 
 
 Привязана к прецеденту «Назначить курс преподавателю» (assignCourse(course)).
+
+Вывод программы
+
+<img width="788" height="224" alt="run_screenshot" src="https://github.com/user-attachments/assets/b4b721fe-f036-4ee4-a294-886b03d3673d" />
